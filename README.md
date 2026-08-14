@@ -79,6 +79,7 @@ Requires `openpyxl` to parse the `.xlsx` files.
 checks for `openpyxl` and installs it automatically if missing:
 ```
 cd reconliciationScript
+chmod +x reconicliationRun.sh
 ./reconicliationRun.sh
 ```
 
@@ -87,8 +88,6 @@ run from PowerShell:
 ```
 .\WindowsHealthCheck.ps1
 ```
-May require `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
-if script execution is disabled by default.
 
 ## What I'd do with more time
 
@@ -98,3 +97,4 @@ if script execution is disabled by default.
 - Lock commands can be issues to computers with terminated users, mitigating risk and perhaps lowering severity 
 - For Linux, depending on the management solution in place, a similar approach could be a script or scheduled task uploading device state to a central location. 
 - If Windows is managed by Entra then perhaps polling Microsoft Graph API for that info would be the way to go
+- Program Slack Webhooks for High Severity Incidents
