@@ -23,5 +23,5 @@ action needed — it'll pick back up next time it connects. If anything's
 changed, I'll get our records updated on this end.
 
 Thanks,
-[Your name]
-IT / Endpoint Engineering
+
+IT Endpoint Engineering
